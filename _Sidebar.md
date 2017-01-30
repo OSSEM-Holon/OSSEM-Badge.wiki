@@ -4,7 +4,7 @@
 - [Lesson 01](Lesson-01.md)
 
 # Setup Environment
-- [Eclipse](setup/Eclipse.md)
+- [Eclipse](setup/Eclipse-Setup.md)
 
 ## Operation Systems
 - [Ubuntu Setup](setup/Ubuntu-Setup.md)
