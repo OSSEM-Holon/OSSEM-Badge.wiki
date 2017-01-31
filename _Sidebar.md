@@ -9,7 +9,7 @@
 - [Windows 7/10](setup/Windows-Setup.md)
 
 # Lessons
-- [Lesson 00](lessons/Lesson-00.md)
-- [Lesson 01](lessons/Lesson-01.md)
+- [Lesson 00](lessons/Lesson-00)
+- [Lesson 01](lessons/Lesson-01)
 
 
