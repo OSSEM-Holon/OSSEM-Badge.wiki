@@ -10,6 +10,6 @@
 
 # Lessons
 - [Lesson 00](lessons/Lesson-00)
-- [Lesson 01](lessons/Lesson-01)
+- [Lesson 01](Lesson-01)
 
 
