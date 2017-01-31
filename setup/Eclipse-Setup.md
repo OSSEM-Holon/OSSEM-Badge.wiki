@@ -58,7 +58,7 @@ In the Arguments box type
 ```bash
 write ${project_loc}/Debug/${project_name}.bin 0x08000000
 ```
-![eclipse-external-tools-config](../images/eclipse_external_tools_config.png)
+![eclipse-external-tools-config](images/eclipse_external_tools_config.png)
 Basically this is telling Eclipse to use this command when we click on this
 button. Kind of slick!
 ```
@@ -75,7 +75,7 @@ Open the BlinkLed.h and on the line
 ```
 Change the 12 to a 13. Save the file. Make sure you are in Debug mode. Click the
 hammer drop-down and click Debug. Debug mode is now compiled. 
-![eclipse-debug-hammer](../images/eclipse_debug_hammer.png)
+![eclipse-debug-hammer](images/eclipse_debug_hammer.png)
 Now, ensure your ST-Link flasher is hooked up to your computer and to your
 STM32F10x development board and click the play button with the toolbox. This
 will burn the .bin file to your device. If all was well your device should have
