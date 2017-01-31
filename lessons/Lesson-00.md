@@ -1,4 +1,4 @@
-# Lesson 0
+# Lesson 00
 
 ## Required Hardware
 The hardware required for the badge development is:
