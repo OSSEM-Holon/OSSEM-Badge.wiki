@@ -34,7 +34,7 @@ have a setup guide:
 - [Windows 7/10](Windows-Setup)
 
 ### Linux
-- [Ubuntu 16.04](docs/ubuntu-badge-setup-how-to.md)
+- [Ubuntu 16.04](Ubuntu-Setup)
 
 ## Eclipse
 A work in progress guide for setting up [Eclipse](docs/eclipse_setup.md). If you
