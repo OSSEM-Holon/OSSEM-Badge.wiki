@@ -16,7 +16,7 @@ component. It is not necessary to have a *deep* understanding of the components.
 
 ## Getting started!
 - It is **highly** recommended that you spend some time reading through [Lesson
-  0](lessons/lesson0.md) to set up your environment and acquire the necessary
+  0](lessons/Lesson-00.md) to set up your environment and acquire the necessary
   hardware/software. 
 - Once you have Lesson 0 completed get acquainted with git and
   [github](https://guides.github.com/activities/hello-world/). Nothing fancy
