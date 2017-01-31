@@ -37,7 +37,7 @@ have a setup guide:
 - [Ubuntu 16.04](Ubuntu-Setup)
 
 ## Eclipse
-A work in progress guide for setting up [Eclipse](docs/eclipse_setup.md). If you
+A work in progress guide for setting up [Eclipse](Eclipse-Setup). If you
 find issues with the guide or if something is not clear contact either @gaterbyte
 or @steve-offutt.
 
