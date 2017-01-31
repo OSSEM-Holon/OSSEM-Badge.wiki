@@ -31,7 +31,7 @@ learn on different operating systems. Currently the following operating systems
 have a setup guide:
 ## Different OS Guides
 ### Windows
-- [Windows 7/10](docs/windows-badge-setup-how-to.md)
+- [Windows 7/10](Windows-Setup)
 
 ### Linux
 - [Ubuntu 16.04](docs/ubuntu-badge-setup-how-to.md)
