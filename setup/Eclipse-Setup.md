@@ -7,7 +7,7 @@ example /home/your\_username/workspace). Once Eclipse is loaded up go to Help >
 Eclipse Marketplace... In the find search bar we are going to type GNU. We need
 to install GNU ARM Eclipse 3.1.1. This will install the necessary libraries in
 Eclipse to allow us to compile STM32 software within Eclipse. 
-![eclipse-marketplace](gnu_eclipse_marketplace.png)
+![eclipse-marketplace](images/gnu_eclipse_marketplace.png)
 
 Once finished installing, accepting agreements and restarting Eclipse, go to
 File > New > C/C++ Project. Click C++ Managed Build and then Next. Give your
