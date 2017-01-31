@@ -13,15 +13,15 @@ Once finished installing, accepting agreements and restarting Eclipse, go to
 File > New > C/C++ Project. Click C++ Managed Build and then Next. Give your
 project a name and then in the Project type column select STM32F10x C/C++
 Project and click Next. 
-![eclipse-new-project00](../images/eclipse_make_new_project00.png)
+![eclipse-new-project00](images/eclipse_make_new_project00.png)
 Our flash size should be 64kB. Verify that it is. This
 was the only field that I had to change on mine. Verify that Content is Blinky
 (blink a led) and click next. 
-![eclipse-new-project01](../images/eclipse_make_new_project01.png)
+![eclipse-new-project01](images/eclipse_make_new_project01.png)
 Accept the defaults and click next on the next two
 windows. 
-![eclipse-new-project02](../images/eclipse_make_new_project02.png)
-![eclipse-new-project03](../images/eclipse_make_new_project03.png)
+![eclipse-new-project02](images/eclipse_make_new_project02.png)
+![eclipse-new-project03](images/eclipse_make_new_project03.png)
 For the Cross GNU ARM Toolchain ensure that your Toolchain path is
 correct. If you installed via the package manager it should be /usr/bin. If you
 are unsure of this open a terminal and type
@@ -31,7 +31,7 @@ whereis arm-none-eabi-gcc
 This will show you where all of the toolchain binaries exist. Once you have the
 path entered in, click Finish and we're ready to start programming/flashing our
 chip!
-![eclipse-new-project04](../images/eclipse_make_new_project04.png)
+![eclipse-new-project04](images/eclipse_make_new_project04.png)
 
 The first thing you should do is right-click the project in the **Project
 Explorer** and go to **Properties**. Click on **C/C++ Build** and then
