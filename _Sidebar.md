@@ -2,14 +2,14 @@
 
 # Setup Environment
 ## Development Environment
-- [Eclipse](setup/Eclipse-Setup.md)
+- [Eclipse](Eclipse-Setup)
 
 ## Operation Systems
-- [Ubuntu Setup](setup/Ubuntu-Setup.md)
-- [Windows 7/10](setup/Windows-Setup.md)
+- [Ubuntu Setup](Ubuntu-Setup)
+- [Windows 7/10](Windows-Setup)
 
 # Lessons
-- [Lesson 00](lessons/Lesson-00)
+- [Lesson 00](Lesson-00)
 - [Lesson 01](Lesson-01)
 
 
