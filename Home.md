@@ -15,7 +15,7 @@ The other components of the badge will follow a similar pattern learning each
 component. It is not necessary to have a *deep* understanding of the components. 
 
 ## Getting started!
-- It is **highly** recommended that you spend some time reading through [Lesson-00](lessons/Lesson-00) to set up your environment and acquire the necessary
+- It is **highly** recommended that you spend some time reading through [Lesson-00](Lesson-00) to set up your environment and acquire the necessary
   hardware/software. 
 - Once you have Lesson 0 completed get acquainted with git and
   [github](https://guides.github.com/activities/hello-world/). Nothing fancy
