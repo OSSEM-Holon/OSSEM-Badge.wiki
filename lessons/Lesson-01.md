@@ -1,4 +1,4 @@
-# Lesson 1: Using the OLED (1/25/17 - ?)
+# Lesson 01: Using the OLED (1/25/17 - ?)
 It is assumed that the user has the necessary environment set up. That is, for
 their given OS the toolchains are set up correctly, the user is able to
 communicate with the ST-Link device and Eclipse has been configured correctly.
