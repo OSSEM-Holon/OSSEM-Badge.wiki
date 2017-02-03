@@ -63,6 +63,3 @@ The way we hook up the ST-Link is as follows:
 fry potentially fry your board. It is worth asking before plugging into random
 ports! You have been warned. 
 
-# Lessons
-[Lesson 0](lessons/lesson0.md): Basic setup and blinky program
-[Lesson 1](lessons/lesson1.md): OLED LCD
