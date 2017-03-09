@@ -7,6 +7,7 @@
 ## Operation Systems
 - [Ubuntu Setup](Ubuntu-Setup)
 - [Windows 7/10](Windows-Setup)
+- [MacOS](Mac-Setup)
 
 # Lessons
 - [Lesson 00](Lesson-00)
